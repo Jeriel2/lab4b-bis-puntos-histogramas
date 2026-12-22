@@ -2,6 +2,7 @@
 
 **Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence · **Fecha:** 22/12/2026
 
+**Github:** https://github.com/Jeriel2/lab4b-bis-puntos-histogramas.git
 ## Resumen ejecutivo
 
 Las ventas diarias del piloto tienen una mediana de 1.732 USD y muestran dos concentraciones: días laborables y fines de semana. La mediana de fin de semana (2.471 USD) supera a la laborable (1.574 USD) en 897 USD (57 %). Antes de escalar el formato, gerencia debe planificar ambos tipos de día por separado y revisar los días atípicos, en especial la venta de 320 USD en El Batán.
